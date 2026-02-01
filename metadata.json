@@ -1,0 +1,7 @@
+{
+  "name": "SiteSpeak - Construction AI Translator",
+  "description": "Real-time bidirectional voice translation for construction sites using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
