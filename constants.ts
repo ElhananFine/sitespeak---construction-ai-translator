@@ -1,18 +1,54 @@
-import { Language } from './types';
+import { Language } from "./types";
 
 export const SUPPORTED_LANGUAGES: Language[] = [
-  { id: 'lk', name: 'סרי לנקה (סינהלית)', englishName: 'Sinhala', flag: '🇱🇰', code: 'si-LK' },
-  { id: 'in', name: 'הודו (הינדי)', englishName: 'Hindi', flag: '🇮🇳', code: 'hi-IN' },
-  { id: 'th', name: 'תאילנד (תאית)', englishName: 'Thai', flag: '🇹🇭', code: 'th-TH' },
-  { id: 'ar', name: 'ערבית', englishName: 'Arabic', flag: '🇵🇸', code: 'ar-IL' },
-  { id: 'ru', name: 'רוסית', englishName: 'Russian', flag: '🇷🇺', code: 'ru-RU' },
-  { id: 'zh', name: 'סינית', englishName: 'Chinese', flag: '🇨🇳', code: 'zh-CN' },
-  { id: 'en', name: 'אנגלית', englishName: 'English', flag: '🇺🇸', code: 'en-US' },
+  {
+    id: "lk",
+    name: "סרי לנקה (סינהלית)",
+    englishName: "Sinhala",
+    flag: "🇱🇰",
+    code: "si-LK",
+  },
+  {
+    id: "in",
+    name: "הודו (הינדי)",
+    englishName: "Hindi",
+    flag: "🇮🇳",
+    code: "hi-IN",
+  },
+  {
+    id: "th",
+    name: "תאילנד (תאית)",
+    englishName: "Thai",
+    flag: "🇹🇭",
+    code: "th-TH",
+  },
+  { id: "ar", name: "ערבית", englishName: "Arabic", flag: "🇵🇸", code: "ar-IL" },
+  {
+    id: "ru",
+    name: "רוסית",
+    englishName: "Russian",
+    flag: "🇷🇺",
+    code: "ru-RU",
+  },
+  {
+    id: "zh",
+    name: "סינית",
+    englishName: "Chinese",
+    flag: "🇨🇳",
+    code: "zh-CN",
+  },
+  {
+    id: "en",
+    name: "אנגלית",
+    englishName: "English",
+    flag: "🇺🇸",
+    code: "en-US",
+  },
 ];
 
 // Updated to reflect efficient Flash model usage
-export const COST_PER_MINUTE_USD = 0.04; 
-export const USD_TO_ILS = 3.75; 
+export const COST_PER_MINUTE_USD = 0.026;
+export const USD_TO_ILS = 3.05;
 
 export const SYSTEM_INSTRUCTION = (targetLang: string) => `
 ACT AS A BIDIRECTIONAL SIMULTANEOUS INTERPRETER.
